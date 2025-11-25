@@ -1,0 +1,58 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.h5
+*.hdf5
+*.keras
+
+# Virtual Environment
+venv/
+.env/
+ENV/
+env/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# TensorFlow / Keras
+logs/
+logs/*
+
+# Model artifacts
+*.ckpt
+*.ckpt.*
+*.pb
+saved_model/
+models/
+checkpoints/
+
+# Dataset folders (large files)
+data/
+datasets/
+*.csv
+*.tsv
+*.xlsx
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# User uploads or generated files
+uploads/
+outputs/
+results/
+
